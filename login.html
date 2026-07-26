@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+
+    <input type="Email" placeholder="Enter Email Address" id="email">
+    <input type="text" placeholder="Enter Password" id="password">
+    <button id="signup">login</button>
+    <a href="./signup.html">Already have an Account: Sign-Up</a>
+    
+
+
+
+
+
+    <Script src="https://www.gstatic.com/firebasejs/12.16.0/firebase-app-compat.js"> </Script>
+    <script src="https://www.gstatic.com/firebasejs/12.16.0/firebase-auth-compat.js"></script>
+    <script>
+         const firebaseConfig = {
+    apiKey: "AIzaSyB89jiZjnrJ41Kd25IFQLwKHhkDcHjELJE",
+    authDomain: "quiz-app-3bdc3.firebaseapp.com",
+    projectId: "quiz-app-3bdc3",
+    storageBucket: "quiz-app-3bdc3.firebasestorage.app",
+    messagingSenderId: "548394584326",
+    appId: "1:548394584326:web:7f9244d2574808c744f687"
+  };
+
+  firebase.initializeApp(firebaseConfig)
+</script>
+<script src="signup.js">
+</script>
+
+</body>
+</html>
